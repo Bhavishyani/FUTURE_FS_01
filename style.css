@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+/* Header */
+header {
+  padding: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Hero */
+.hero {
+  padding: 80px 20px;
+}
+
+.hero span {
+  color: #38bdf8;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #38bdf8;
+  color: black;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+/* Cards */
+.card {
+  background: #1e293b;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* Skills */
+.skills span {
+  display: inline-block;
+  margin: 10px;
+  padding: 8px 15px;
+  background: #38bdf8;
+  color: black;
+  border-radius: 20px;
+}
+
+/* Project */
+.project {
+  background: #334155;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 250px;
+  margin: auto;
+}
+
+input, textarea {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  padding: 10px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 10px;
+}
+
+.card p {
+  margin: 10px 0;
+  font-size: 16px;
+}
